@@ -194,7 +194,7 @@ references.csv
 
 ## 🧑‍💻 Author
 
-**Immmanuvel Raja Nicholas Mani**
+**Immanuvel Raja Nicholas Mani**
 
 ---
 
