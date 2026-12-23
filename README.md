@@ -128,7 +128,7 @@ Singer, M. et al. The third international consensus definitions for sepsis and s
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/lekshman-babu/PaperStatsExtractor.git
+git clone https://github.com/ImmanuvelRJ/PaperStatsExtractor.git
 cd PaperStatsExtractor
 ```
 
